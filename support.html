@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SharedCountdowns — Support</title>
+<style>
+  :root {
+    --bg: #0d0d0f;
+    --card: rgba(255,255,255,0.06);
+    --hairline: rgba(255,255,255,0.10);
+    --text: #ffffff;
+    --text-dim: rgba(255,255,255,0.62);
+    --text-faint: rgba(255,255,255,0.42);
+    --gold: #e8a33d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    padding: 48px 22px 80px;
+    display: flex;
+    justify-content: center;
+  }
+  .wrap { width: 100%; max-width: 620px; }
+
+  .emoji { font-size: 44px; display: block; margin-bottom: 14px; }
+  h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; }
+  .tagline { color: var(--text-dim); font-size: 15px; margin-top: 8px; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: 18px;
+    padding: 22px 22px;
+    margin-top: 26px;
+  }
+  h2 {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--text-faint);
+    margin-bottom: 14px;
+  }
+  .email-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #000;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 12px;
+  }
+  .email-sub { color: var(--text-dim); font-size: 14px; margin-top: 12px; }
+
+  .q { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+  .a { color: var(--text-dim); font-size: 15px; }
+  .faq-item + .faq-item { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--hairline); }
+
+  a.link { color: var(--gold); text-decoration: none; }
+  a.link:hover { text-decoration: underline; }
+
+  footer {
+    color: var(--text-faint);
+    font-size: 13px;
+    margin-top: 32px;
+    text-align: center;
+  }
+  footer a { color: var(--text-faint); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <span class="emoji">🗓️</span>
+    <h1>SharedCountdowns</h1>
+    <p class="tagline">Count down to what matters — solo or with your people.</p>
+
+    <!-- ===== CONTACT ===== -->
+    <div class="card">
+      <h2>Get in touch</h2>
+      <!-- 👇 REPLACE the email in BOTH places below with your real support address -->
+      <a class="email-btn" href="mailto:f.binmubarak@gmail.com?subject=SharedCountdowns%20Support">Email support</a>
+      <p class="email-sub">
+        Questions, bugs, or feedback? Write to
+        <a class="link" href="mailto:f.binmubarak@gmail.com">f.binmubarak@gmail.com</a>
+        and we'll get back to you.
+      </p>
+    </div>
+
+    <!-- ===== FAQ ===== -->
+    <div class="card">
+      <h2>Common questions</h2>
+
+      <div class="faq-item">
+        <p class="q">How do I share countdowns with someone?</p>
+        <p class="a">Open the people icon on the Countdowns tab to see your group's invite code. Anyone who enters that code when they open the app joins your group and sees the same countdowns.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="q">Are my events private by default?</p>
+        <p class="a">Yes. Every countdown you create is private until you choose to share it. You can set each event to Private, Shared, or Special.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="q">Can I use the app on my own?</p>
+        <p class="a">Absolutely. You don't need anyone else — create a space, add your countdowns, and use the widgets and calendar just for yourself.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="q">How do the widgets work?</p>
+        <p class="a">Add a SharedCountdowns widget from your home screen or lock screen. It shows your upcoming events and updates automatically as they get closer.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="q">What does Premium include?</p>
+        <p class="a">Premium unlocks unlimited groups, calendar import, custom colors, and photo icons. It's available as a monthly, yearly, or lifetime purchase.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="q">I can't get notifications.</p>
+        <p class="a">Notifications are set per device. Go to Settings inside the app to check they're on, and make sure notifications are allowed for SharedCountdowns in your phone's system Settings.</p>
+      </div>
+    </div>
+
+    <footer>
+      <!-- Optional: point this at your privacy policy page -->
+      <a class="link" href="privacy.html">Privacy Policy</a>
+      <br><br>
+      © 2026 Interstices. All rights reserved.
+    </footer>
+
+  </div>
+</body>
+</html>
