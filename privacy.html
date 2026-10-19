@@ -1,70 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SharedCountdowns — Privacy Policy</title>
+<title>SharedCountdowns – Privacy Policy</title>
 <style>
-  body { font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 640px;
-         margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  :root { --bg:#fbf8f2; --ink:#1b1a17; --muted:#5d5a52; --gold:#b9852c; --rule:#e6dfd2; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0d0d0f; --ink:#f2efe8; --muted:#a8a397; --gold:#e8a33d; --rule:#26252a; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:40px 20px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; } h2 { font-size:19px; margin:32px 0 8px; color:var(--gold); }
+  p, li { color:var(--ink); } .muted { color:var(--muted); font-size:14px; }
+  ul { padding-left:20px; } li { margin:4px 0; } hr { border:0; border-top:1px solid var(--rule); margin:32px 0; }
+  a { color:var(--gold); }
 </style>
 </head>
 <body>
-<h1>SharedCountdowns — Privacy Policy</h1>
-<p><em>Last updated: July 5, 2026</em></p>
+<main>
+<h1>SharedCountdowns Privacy Policy</h1>
+<p class="muted">Applies to the iPhone and Android apps. Last updated: 18 October 2026.</p>
 
-<p>SharedCountdowns is a shared countdown and calendar app. This policy explains
-what data the app handles and how.</p>
+<p>SharedCountdowns lets you count down to events and share them with the people you choose. This page explains what the app stores, why, and how to delete it.</p>
 
-<h2>What we store</h2>
-<p>When you use the app, the following is stored on our backend (hosted by
-Supabase) so it can sync between the members of your groups:</p>
+<h2>What we store on our server</h2>
+<p>To share events between people and devices, the app stores the following on our backend, which is hosted by Supabase:</p>
 <ul>
-  <li>The countdowns you create: title, date, icon (an emoji or a small photo
-      thumbnail you choose), color, notes, and category.</li>
-  <li>The display name you enter for each group, and the groups you belong to.</li>
-  <li>An anonymous account identifier created automatically on first launch.
-      We do not collect your name, email address, phone number, or any contact
-      details.</li>
+  <li><strong>Your countdowns:</strong> title, date and time, end date, icon (an emoji or a small photo thumbnail), colour, background, note, category and repeat setting.</li>
+  <li><strong>Groups:</strong> the groups you belong to, your role in each, the display name and colour you choose for each group, invite codes, and which events you have pinned.</li>
+  <li><strong>An account identifier:</strong> created anonymously the first time you open the app. You don't need an email address or password to use SharedCountdowns.</li>
+  <li><strong>Your email address, only if you choose to save your account.</strong> It is used only to send you a one-time sign-in code, so you can restore your countdowns on a new phone. It is never used for marketing.</li>
+  <li><strong>A notification token, only if you turn on notifications about other people's changes.</strong> This lets us tell your phone when someone in your group adds or changes an event.</li>
+  <li><strong>Calendar subscription settings, only if you use the calendar feed:</strong> a private feed link and the events you've chosen to leave out of it.</li>
 </ul>
 
-<h2>What stays on your device</h2>
+<h2>What stays on your phone</h2>
 <ul>
-  <li>Reminder preferences and notification schedules.</li>
-  <li>Appearance settings (theme, colors, language).</li>
-  <li>Calendar import: if you choose to import events, the app reads your
-      device calendars locally. Only the events you explicitly select are
-      turned into countdowns and synced.</li>
-  <li>Photo icons: if you pick a photo, a small thumbnail is created on your
-      device and stored with the countdown so your group members can see it.
-      The original photo is never uploaded or accessed again.</li>
+  <li>Reminder settings and scheduled reminders.</li>
+  <li>Appearance and language settings, and the icons the app has learned from your choices.</li>
+  <li>A copy of your events for offline use.</li>
+  <li><strong>Your phone's calendar:</strong> the app reads it only when you choose <em>Import from Calendar</em>. Only the events you select are added to SharedCountdowns; nothing else is read or uploaded.</li>
+  <li><strong>Photos:</strong> when you pick a photo as an event icon, the app makes a small thumbnail on your phone and stores only that thumbnail with the event. The original photo is never uploaded.</li>
 </ul>
 
 <h2>What we don't do</h2>
 <ul>
-  <li>No advertising, no trackers, no analytics SDKs.</li>
-  <li>No selling or sharing of data with third parties.</li>
-  <li>No access to your contacts, location, or photo library beyond the single
-      photos you explicitly pick.</li>
+  <li>No ads, and no advertising or analytics trackers.</li>
+  <li>We don't sell or rent your data, and we don't share it with anyone other than the service providers listed below.</li>
+  <li>We don't collect your location, contacts, phone number or real name, unless you type your real name as your display name.</li>
 </ul>
 
-<h2>Purchases</h2>
-<p>Premium subscriptions and purchases are processed entirely by Apple. We do
-not receive or store your payment details.</p>
+<h2>Service providers</h2>
+<ul>
+  <li><strong>Supabase:</strong> hosts the database and sign-in. All data is sent over encrypted connections (HTTPS).</li>
+  <li><strong>Apple Push Notification service:</strong> delivers notifications on iPhone.</li>
+  <li><strong>Apple App Store and Google Play:</strong> process Premium purchases and subscriptions. We never see your payment details.</li>
+</ul>
 
 <h2>Sharing within groups</h2>
-<p>Countdowns marked as shared are visible to all members of the group they
-belong to. Countdowns marked private are visible only to you. Anyone with a
-group's invite code can join that group, so share codes only with people you
-trust.</p>
+<p>Everyone in a group can see that group's events, members' display names and colours. Anyone with a group's invite code can join it, so share codes only with people you trust. Events marked private are visible only to you. Your personal space is never shared.</p>
 
-<h2>Data deletion</h2>
-<p>Deleting a countdown removes it for the whole group. Leaving a group removes
-your membership. To request full deletion of your data, contact us at the
-address below.</p>
+<h2 id="delete-account">Deleting your account and data</h2>
+<p><strong>In the app:</strong> open <em>Settings</em>, then <em>Delete account</em>. This removes your account identifier, your saved email address, your memberships in every group and your personal space with its events. It takes effect immediately and can't be undone.</p>
+<p>Events you added to a <em>shared</em> group stay visible to the other members of that group, shown with the name you used, because they belong to the group. You can delete any of them yourself before deleting your account.</p>
+<p><strong>Without the app:</strong> email <a href="mailto:f.binmubarak@gmail.com?subject=SharedCountdowns%20data%20deletion">f.binmubarak@gmail.com</a> with the subject "Data deletion", and include the email address you saved your account with, or an invite code of a group you're in, so we can find your account. We'll delete your data within 30 days and confirm by email.</p>
+<p>Deleting a single countdown removes it for everyone in that group. Leaving a group removes only your membership.</p>
+
+<h2>Children</h2>
+<p>SharedCountdowns is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top of this page will change too.</p>
 
 <h2>Contact</h2>
-<p>Questions or deletion requests: <strong><a href="mailto:f.binmubarak@gmail.com">f.binmubarak@gmail.com</a></strong></p>
+<p>Questions or requests: <a href="mailto:f.binmubarak@gmail.com">f.binmubarak@gmail.com</a></p>
+<hr>
+<p class="muted">SharedCountdowns · Faisal Mubarak</p>
+</main>
 </body>
 </html>
